@@ -1,0 +1,149 @@
+order_id,order_date,product,category,region,quantity,unit_price,discount,channel
+1001,2026-01-02,Wireless Mouse,Accessories,West,2,18.99,0.00,Online
+1002,2026-01-02,USB-C Hub,Accessories,West,1,29.99,2.00,Online
+1003,2026-01-03,Laptop 14",Computers,East,1,699.00,20.00,Retail
+1004,2026-01-03,Mechanical Keyboard,Accessories,South,1,79.00,0.00,Online
+1005,2026-01-04,Monitor 27",Displays,North,1,219.00,10.00,Retail
+1006,2026-01-04,HDMI Cable,Accessories,North,3,9.99,0.00,Retail
+1007,2026-01-05,Monitor 27",Displays,West,2,219.00,0.00,Online
+1008,2026-01-06,Laptop Stand,Accessories,East,2,24.99,0.00,Online
+1009,2026-01-07,Webcam,Accessories,South,1,49.00,5.00,Retail
+1010,2026-01-08,Laptop 14",Computers,West,1,699.00,0.00,Online
+1011,2026-01-09,Wireless Mouse,Accessories,East,3,18.99,1.00,Online
+1012,2026-01-10,Desk Lamp,Furniture,North,1,34.50,0.00,Retail
+1013,2026-01-11,Laptop 14",Computers,South,1,699.00,30.00,Online
+1014,2026-01-12,USB-C Hub,Accessories,East,2,29.99,0.00,Retail
+1015,2026-01-13,Monitor 27",Displays,West,1,219.00,5.00,Online
+1016,2026-01-14,Mechanical Keyboard,Accessories,North,2,79.00,0.00,Online
+1017,2026-01-15,HDMI Cable,Accessories,South,5,9.99,0.00,Retail
+1018,2026-01-16,Webcam,Accessories,West,1,49.00,0.00,Online
+1019,2026-01-17,Laptop Stand,Accessories,North,1,24.99,0.00,Retail
+1020,2026-01-18,Desk Lamp,Furniture,East,2,34.50,3.00,Online
+1021,2026-01-19,Wireless Mouse,Accessories,South,4,18.99,2.00,Online
+1022,2026-01-20,Laptop 14",Computers,North,1,699.00,0.00,Retail
+1023,2026-01-21,Monitor 27",Displays,East,1,219.00,0.00,Online
+1024,2026-01-22,USB-C Hub,Accessories,West,3,29.99,5.00,Retail
+1025,2026-01-23,Mechanical Keyboard,Accessories,East,1,79.00,0.00,Online
+1026,2026-01-24,Desk Chair,Furniture,South,1,189.00,10.00,Retail
+1027,2026-01-25,HDMI Cable,Accessories,North,2,9.99,0.00,Online
+1028,2026-01-26,Webcam,Accessories,West,2,49.00,0.00,Retail
+1029,2026-01-27,Laptop Stand,Accessories,East,3,24.99,0.00,Online
+1030,2026-01-28,Desk Lamp,Furniture,South,1,34.50,0.00,Retail
+1031,2026-01-29,Wireless Mouse,Accessories,North,2,18.99,0.00,Online
+1032,2026-01-30,USB-C Hub,Accessories,South,1,29.99,0.00,Retail
+1033,2026-02-01,Laptop 14",Computers,West,2,699.00,40.00,Online
+1034,2026-02-02,Monitor 27",Displays,East,1,219.00,0.00,Retail
+1035,2026-02-03,Mechanical Keyboard,Accessories,North,3,79.00,5.00,Online
+1036,2026-02-04,Desk Chair,Furniture,West,1,189.00,0.00,Online
+1037,2026-02-05,HDMI Cable,Accessories,South,4,9.99,0.00,Retail
+1038,2026-02-06,Webcam,Accessories,East,1,49.00,3.00,Online
+1039,2026-02-07,Laptop Stand,Accessories,North,2,24.99,0.00,Retail
+1040,2026-02-08,Desk Lamp,Furniture,West,1,34.50,0.00,Online
+1041,2026-02-09,Wireless Mouse,Accessories,South,5,18.99,3.00,Online
+1042,2026-02-10,USB-C Hub,Accessories,East,2,29.99,0.00,Retail
+1043,2026-02-11,Laptop 14",Computers,North,1,699.00,15.00,Online
+1044,2026-02-12,Monitor 27",Displays,South,2,219.00,10.00,Retail
+1045,2026-02-13,Mechanical Keyboard,Accessories,West,1,79.00,0.00,Online
+1046,2026-02-14,Desk Chair,Furniture,East,2,189.00,15.00,Retail
+1047,2026-02-15,HDMI Cable,Accessories,North,3,9.99,0.00,Online
+1048,2026-02-16,Webcam,Accessories,South,2,49.00,0.00,Retail
+1049,2026-02-17,Laptop Stand,Accessories,West,1,24.99,0.00,Online
+1050,2026-02-18,Desk Lamp,Furniture,North,3,34.50,5.00,Retail
+1051,2026-02-19,Wireless Mouse,Accessories,East,2,18.99,0.00,Online
+1052,2026-02-20,USB-C Hub,Accessories,South,1,29.99,0.00,Retail
+1053,2026-02-21,Laptop 14",Computers,West,1,699.00,0.00,Online
+1054,2026-02-22,Monitor 27",Displays,North,1,219.00,0.00,Retail
+1055,2026-02-23,Mechanical Keyboard,Accessories,East,2,79.00,0.00,Online
+1056,2026-02-24,Desk Chair,Furniture,South,1,189.00,0.00,Retail
+1057,2026-02-25,HDMI Cable,Accessories,West,6,9.99,2.00,Online
+1058,2026-02-26,Webcam,Accessories,North,1,49.00,0.00,Retail
+1059,2026-02-27,Laptop Stand,Accessories,East,2,24.99,0.00,Online
+1060,2026-02-28,Desk Lamp,Furniture,South,1,34.50,0.00,Retail
+1061,2026-03-01,Wireless Mouse,Accessories,West,3,18.99,0.00,Online
+1062,2026-03-02,USB-C Hub,Accessories,North,2,29.99,0.00,Retail
+1063,2026-03-03,Laptop 14",Computers,East,1,699.00,25.00,Online
+1064,2026-03-04,Monitor 27",Displays,South,2,219.00,0.00,Retail
+1065,2026-03-05,Mechanical Keyboard,Accessories,West,1,79.00,0.00,Online
+1066,2026-03-06,Desk Chair,Furniture,North,1,189.00,10.00,Retail
+1067,2026-03-07,HDMI Cable,Accessories,East,4,9.99,0.00,Online
+1068,2026-03-08,Webcam,Accessories,South,1,49.00,0.00,Retail
+1069,2026-03-09,Laptop Stand,Accessories,West,3,24.99,0.00,Online
+1070,2026-03-10,Desk Lamp,Furniture,North,2,34.50,0.00,Retail
+1071,2026-03-11,Wireless Mouse,Accessories,East,2,18.99,1.00,Online
+1072,2026-03-12,USB-C Hub,Accessories,South,1,29.99,0.00,Retail
+1073,2026-03-13,Laptop 14",Computers,West,1,699.00,0.00,Online
+1074,2026-03-14,Monitor 27",Displays,North,1,219.00,5.00,Retail
+1075,2026-03-15,Mechanical Keyboard,Accessories,East,2,79.00,0.00,Online
+1076,2026-03-16,Desk Chair,Furniture,South,1,189.00,0.00,Online
+1077,2026-03-17,HDMI Cable,Accessories,West,3,9.99,0.00,Retail
+1078,2026-03-18,Webcam,Accessories,North,2,49.00,0.00,Online
+1079,2026-03-19,Laptop Stand,Accessories,East,1,24.99,0.00,Retail
+1080,2026-03-20,Desk Lamp,Furniture,South,1,34.50,0.00,Online
+1081,2026-03-21,Wireless Mouse,Accessories,West,4,18.99,2.00,Online
+1082,2026-03-22,USB-C Hub,Accessories,North,3,29.99,3.00,Retail
+1083,2026-03-23,Laptop 14",Computers,East,2,699.00,35.00,Online
+1084,2026-03-24,Monitor 27",Displays,South,1,219.00,0.00,Retail
+1085,2026-03-25,Mechanical Keyboard,Accessories,West,1,79.00,0.00,Online
+1086,2026-03-26,Desk Chair,Furniture,North,2,189.00,15.00,Retail
+1087,2026-03-27,HDMI Cable,Accessories,East,5,9.99,0.00,Online
+1088,2026-03-28,Webcam,Accessories,South,1,49.00,0.00,Retail
+1089,2026-03-29,Laptop Stand,Accessories,West,2,24.99,0.00,Online
+1090,2026-03-30,Desk Lamp,Furniture,North,1,34.50,0.00,Retail
+1091,2026-03-31,Wireless Mouse,Accessories,East,3,18.99,0.00,Online
+1092,2026-04-01,USB-C Hub,Accessories,South,2,29.99,0.00,Retail
+1093,2026-04-02,Laptop 14",Computers,West,1,699.00,10.00,Online
+1094,2026-04-03,Monitor 27",Displays,North,2,219.00,0.00,Retail
+1095,2026-04-04,Mechanical Keyboard,Accessories,East,1,79.00,0.00,Online
+1096,2026-04-05,Desk Chair,Furniture,South,1,189.00,0.00,Retail
+1097,2026-04-06,HDMI Cable,Accessories,West,3,9.99,0.00,Online
+1098,2026-04-07,Webcam,Accessories,North,1,49.00,0.00,Retail
+1099,2026-04-08,Laptop Stand,Accessories,East,2,24.99,0.00,Online
+1100,2026-04-09,Desk Lamp,Furniture,South,2,34.50,3.00,Retail
+1101,2026-04-10,Wireless Mouse,Accessories,West,5,18.99,3.00,Online
+1102,2026-04-11,USB-C Hub,Accessories,North,1,29.99,0.00,Online
+1103,2026-04-12,Laptop 14",Computers,East,1,699.00,0.00,Retail
+1104,2026-04-13,Monitor 27",Displays,South,1,219.00,0.00,Online
+1105,2026-04-14,Mechanical Keyboard,Accessories,West,3,79.00,5.00,Retail
+1106,2026-04-15,Desk Chair,Furniture,North,1,189.00,0.00,Online
+1107,2026-04-16,HDMI Cable,Accessories,East,4,9.99,0.00,Retail
+1108,2026-04-17,Webcam,Accessories,South,2,49.00,0.00,Online
+1109,2026-04-18,Laptop Stand,Accessories,West,1,24.99,0.00,Retail
+1110,2026-04-19,Desk Lamp,Furniture,North,1,34.50,0.00,Online
+1111,2026-04-20,Wireless Mouse,Accessories,East,2,18.99,0.00,Retail
+1112,2026-01-05,Gaming Headset,Accessories,West,1,59.99,0.00,Online
+1113,2026-01-10,Gaming Headset,Accessories,East,2,59.99,5.00,Retail
+1114,2026-01-15,Standing Desk,Furniture,North,1,349.00,20.00,Retail
+1115,2026-01-20,Standing Desk,Furniture,South,1,349.00,0.00,Online
+1116,2026-01-25,External SSD 1TB,Storage,West,2,89.99,0.00,Online
+1117,2026-01-30,External SSD 1TB,Storage,East,1,89.99,5.00,Retail
+1118,2026-02-04,Gaming Headset,Accessories,South,3,59.99,3.00,Online
+1119,2026-02-09,Standing Desk,Furniture,West,1,349.00,0.00,Online
+1120,2026-02-14,External SSD 1TB,Storage,North,2,89.99,0.00,Retail
+1121,2026-02-19,Gaming Headset,Accessories,East,1,59.99,0.00,Online
+1122,2026-02-24,Standing Desk,Furniture,South,1,349.00,15.00,Retail
+1123,2026-03-01,External SSD 1TB,Storage,West,3,89.99,5.00,Online
+1124,2026-03-06,Gaming Headset,Accessories,North,2,59.99,0.00,Retail
+1125,2026-03-11,Standing Desk,Furniture,East,1,349.00,0.00,Online
+1126,2026-03-16,External SSD 1TB,Storage,South,1,89.99,0.00,Retail
+1127,2026-03-21,Gaming Headset,Accessories,West,1,59.99,0.00,Online
+1128,2026-03-26,Standing Desk,Furniture,North,2,349.00,25.00,Retail
+1129,2026-03-31,External SSD 1TB,Storage,East,2,89.99,0.00,Online
+1130,2026-04-05,Gaming Headset,Accessories,South,2,59.99,0.00,Retail
+1131,2026-04-10,Standing Desk,Furniture,West,1,349.00,0.00,Online
+1132,2026-04-15,External SSD 1TB,Storage,North,1,89.99,0.00,Retail
+1133,2026-04-20,Gaming Headset,Accessories,East,1,59.99,0.00,Online
+1134,2026-01-07,Bluetooth Speaker,Audio,West,1,39.99,0.00,Online
+1135,2026-01-14,Bluetooth Speaker,Audio,East,2,39.99,0.00,Retail
+1136,2026-01-21,Bluetooth Speaker,Audio,North,1,39.99,3.00,Online
+1137,2026-01-28,Bluetooth Speaker,Audio,South,3,39.99,5.00,Retail
+1138,2026-02-05,Bluetooth Speaker,Audio,West,2,39.99,0.00,Online
+1139,2026-02-12,Bluetooth Speaker,Audio,East,1,39.99,0.00,Retail
+1140,2026-02-19,Bluetooth Speaker,Audio,North,2,39.99,0.00,Online
+1141,2026-02-26,Bluetooth Speaker,Audio,South,1,39.99,0.00,Retail
+1142,2026-03-05,Bluetooth Speaker,Audio,West,3,39.99,2.00,Online
+1143,2026-03-12,Bluetooth Speaker,Audio,East,1,39.99,0.00,Retail
+1144,2026-03-19,Bluetooth Speaker,Audio,North,2,39.99,0.00,Online
+1145,2026-03-26,Bluetooth Speaker,Audio,South,1,39.99,0.00,Retail
+1146,2026-04-02,Bluetooth Speaker,Audio,West,2,39.99,0.00,Online
+1147,2026-04-09,Bluetooth Speaker,Audio,East,1,39.99,0.00,Retail
+1148,2026-04-16,Bluetooth Speaker,Audio,North,1,39.99,0.00,Online
